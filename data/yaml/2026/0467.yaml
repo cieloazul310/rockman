@@ -1,13 +1,13 @@
-id: "20260457"
-week: 457
+id: "20260467"
+week: 467
 year: 2026
 title: クリスマスなロックナンバーで漫遊記
 guests: []
 categories: []
 date: 2026-12-12
 playlist:
-  - id: "2026045701"
-    week: 457
+  - id: "2026046701"
+    week: 467
     index: 3878
     indexInWeek: 1
     title: サプール
@@ -17,8 +17,8 @@ playlist:
     label: ポリドール
     corner: 漫遊前の一曲
     selector: 草野マサムネ
-  - id: "2026045702"
-    week: 457
+  - id: "2026046702"
+    week: 467
     index: 3879
     indexInWeek: 2
     title: Merry Xmas Everybody
@@ -28,8 +28,8 @@ playlist:
     label: Polydor
     youtube: https://www.youtube.com/watch?v=PTslBTBl1X8
     selector: 草野マサムネ
-  - id: "2026045703"
-    week: 457
+  - id: "2026046703"
+    week: 467
     index: 3880
     indexInWeek: 3
     title: Happy Xmas (War Is Over)
@@ -39,8 +39,8 @@ playlist:
     label: Apple
     youtube: g_kj60DIq2M
     selector: 草野マサムネ
-  - id: "2026045704"
-    week: 457
+  - id: "2026046704"
+    week: 467
     index: 3881
     indexInWeek: 4
     title: I Wish It Could Be Christmas Everyday
@@ -50,8 +50,8 @@ playlist:
     label: Harvest
     youtube: IJPc7esgvsA
     selector: 草野マサムネ
-  - id: "2026045705"
-    week: 457
+  - id: "2026046705"
+    week: 467
     index: 3882
     indexInWeek: 5
     title: Christmas Is the Time to Say 'I Love You'
@@ -61,8 +61,8 @@ playlist:
     label: Capitol
     youtube: JnOBggLe0tY
     selector: 草野マサムネ
-  - id: "2026045706"
-    week: 457
+  - id: "2026046706"
+    week: 467
     index: 3883
     indexInWeek: 6
     title: I Won't Be Home for Christmas
@@ -72,8 +72,8 @@ playlist:
     label: MCA
     youtube: UVPdkfVYvk0
     selector: 草野マサムネ
-  - id: "2026045707"
-    week: 457
+  - id: "2026046707"
+    week: 467
     index: 3884
     indexInWeek: 7
     title: Fairytale of New York
@@ -83,8 +83,8 @@ playlist:
     label: Pogue Mahone
     youtube: qSkN4EXhBR8
     selector: 草野マサムネ
-  - id: "2026045708"
-    week: 457
+  - id: "2026046708"
+    week: 467
     index: 3885
     indexInWeek: 8
     title: あなたはやって来る 〜Dear Santa〜
