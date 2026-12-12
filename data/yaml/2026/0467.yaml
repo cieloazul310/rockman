@@ -1,0 +1,98 @@
+id: "20260457"
+week: 457
+year: 2026
+title: クリスマスなロックナンバーで漫遊記
+guests: []
+categories: []
+date: 2026-12-12
+playlist:
+  - id: "2026045701"
+    week: 457
+    index: 3878
+    indexInWeek: 1
+    title: サプール
+    artist: スピッツ
+    year: 2026
+    nation: JPN
+    label: ポリドール
+    corner: 漫遊前の一曲
+    selector: 草野マサムネ
+  - id: "2026045702"
+    week: 457
+    index: 3879
+    indexInWeek: 2
+    title: Merry Xmas Everybody
+    artist: Slade
+    year: 1973
+    nation: UK
+    label: Polydor
+    youtube: https://www.youtube.com/watch?v=PTslBTBl1X8
+    selector: 草野マサムネ
+  - id: "2026045703"
+    week: 457
+    index: 3880
+    indexInWeek: 3
+    title: Happy Xmas (War Is Over)
+    artist: John & Yoko The Plastic Ono Band
+    year: 1971
+    nation: UK
+    label: Apple
+    youtube: g_kj60DIq2M
+    selector: 草野マサムネ
+  - id: "2026045704"
+    week: 457
+    index: 3881
+    indexInWeek: 4
+    title: I Wish It Could Be Christmas Everyday
+    artist: Wizzard
+    year: 1973
+    nation: UK
+    label: Harvest
+    youtube: IJPc7esgvsA
+    selector: 草野マサムネ
+  - id: "2026045705"
+    week: 457
+    index: 3882
+    indexInWeek: 5
+    title: Christmas Is the Time to Say 'I Love You'
+    artist: Billy Squier
+    year: 1981
+    nation: US
+    label: Capitol
+    youtube: JnOBggLe0tY
+    selector: 草野マサムネ
+  - id: "2026045706"
+    week: 457
+    index: 3883
+    indexInWeek: 6
+    title: I Won't Be Home for Christmas
+    artist: Blink-182
+    year: 2001
+    nation: US
+    label: MCA
+    youtube: UVPdkfVYvk0
+    selector: 草野マサムネ
+  - id: "2026045707"
+    week: 457
+    index: 3884
+    indexInWeek: 7
+    title: Fairytale of New York
+    artist: The Pogues
+    year: 1987
+    nation: UK
+    label: Pogue Mahone
+    youtube: qSkN4EXhBR8
+    selector: 草野マサムネ
+  - id: "2026045708"
+    week: 457
+    index: 3885
+    indexInWeek: 8
+    title: あなたはやって来る 〜Dear Santa〜
+    artist: 小谷美紗子
+    kana: おだにみさこ
+    year: 1997
+    nation: JPN
+    label: ユニバーサル
+    youtube: RL9Jf-_Yv5I
+    selector: 草野マサムネ
+    corner: ちょっぴりタイムマシン
