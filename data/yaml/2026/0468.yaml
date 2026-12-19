@@ -1,0 +1,50 @@
+id: "20260468"
+week: 468
+year: 2026
+title: ロク漫祭で漫遊記
+guests: ["三輪テツヤ", "田村明浩", "崎山龍男"]
+categories: ["ゲスト回"]
+date: 2026-12-19
+playlist:
+  - id: "2026046801"
+    week: 468
+    index: 3886
+    indexInWeek: 1
+    title: プール (Live 2026 at ロク漫祭)
+    artist: スピッツ
+    year: 2026
+    nation: JPN
+    label: 未発表音源
+    selector: 草野マサムネ
+  - id: "2026046802"
+    week: 468
+    index: 3887
+    indexInWeek: 2
+    title: About You (Live 2026 at ロク漫祭)
+    artist: Teenage Fanclub
+    year: 2026
+    nation: UK
+    label: 未発表音源
+    selector: 草野マサムネ
+  - id: "2026046803"
+    week: 468
+    index: 3888
+    indexInWeek: 3
+    title: more than words (Live 2026 at ロク漫祭)
+    artist: 羊文学
+    kana: ひつじぶんがく
+    year: 2026
+    nation: JPN
+    label: 未発表音源
+    youtube: OREQyGP37Sk
+    selector: 草野マサムネ
+  - id: "2026046804"
+    week: 468
+    index: 3889
+    indexInWeek: 4
+    title: Like a Daydream (Live 2026 at ロク漫祭)
+    artist: Ride
+    year: 2026
+    nation: UK
+    label: 未発表音源
+    selector: 草野マサムネ
