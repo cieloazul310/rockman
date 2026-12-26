@@ -1,0 +1,97 @@
+id: "20260466"
+week: 466
+year: 2026
+title: Styxで漫遊記
+guests: []
+categories: ["アーティスト特集"]
+date: 2026-12-05
+playlist:
+  - id: "2026046601"
+    week: 466
+    index: 3870
+    indexInWeek: 1
+    title: 夢でも会おうね
+    artist: スピッツ
+    year: 2026
+    nation: JPN
+    label: ポリドール
+    corner: 漫遊前の一曲
+    selector: 草野マサムネ
+  - id: "2026046602"
+    week: 466
+    index: 3871
+    indexInWeek: 2
+    title: Rockin' the Paradise
+    artist: Styx
+    year: 1981
+    nation: US
+    label: A&M
+    youtube: FVRXHUI1NwI
+    selector: 草野マサムネ
+  - id: "2026046603"
+    week: 466
+    index: 3872
+    indexInWeek: 3
+    title: Lady
+    artist: Styx
+    year: 1973
+    nation: US
+    label: Wooden Nickel
+    youtube: rOGpyV-hHtw
+    selector: 草野マサムネ
+  - id: "2026046604"
+    week: 466
+    index: 3873
+    indexInWeek: 4
+    title: Babe
+    artist: Styx
+    year: 1979
+    nation: US
+    label: A&M
+    youtube: yaVyQS1T7TY
+    selector: 草野マサムネ
+  - id: "2026046605"
+    week: 466
+    index: 3874
+    indexInWeek: 5
+    title: Lights
+    artist: Styx
+    year: 1979
+    nation: US
+    label: A&M
+    youtube: YraWuJxPcyU
+    selector: 草野マサムネ
+  - id: "2026046606"
+    week: 466
+    index: 3875
+    indexInWeek: 6
+    title: Mr. Roboto
+    artist: Styx
+    year: 1983
+    nation: US
+    label: A&M
+    youtube: uc6f_2nPSX8
+    selector: 草野マサムネ
+  - id: "2026046607"
+    week: 466
+    index: 3876
+    indexInWeek: 7
+    title: Everybody Raise a Glass
+    artist: Styx
+    year: 2025
+    nation: US
+    label: Universal
+    youtube: 7qKqpTFxzqg
+    selector: 草野マサムネ
+  - id: "2026046608"
+    week: 466
+    index: 3877
+    indexInWeek: 8
+    title: 飲みに来ないか
+    artist: スキマスイッチ
+    year: 2005
+    nation: JPN
+    label: BMG JAPAN
+    youtube: 16dCkDnhpAA
+    selector: 草野マサムネ
+    corner: ちょっぴりタイムマシン
