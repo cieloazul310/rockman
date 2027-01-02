@@ -1,0 +1,96 @@
+id: "20270470"
+week: 470
+year: 2027
+title: 2026年 気になった曲で漫遊記・国内編
+guests: []
+categories: ["今年気になった曲"]
+date: 2027-01-02
+playlist:
+  - id: "2027047001"
+    week: 470
+    index: 3899
+    indexInWeek: 1
+    title: kettle
+    artist: スピッツ
+    year: 2026
+    nation: JPN
+    label: ポリドール
+    selector: 草野マサムネ
+  - id: "2027047002"
+    week: 470
+    index: 3900
+    indexInWeek: 2
+    title: おじいさんへ
+    artist: 坂本慎太郎
+    kana: さかもとしんたろう
+    year: 2026
+    nation: JPN
+    label: zelone records
+    youtube: rJw9QNacQm8
+    selector: 草野マサムネ
+  - id: "2027047003"
+    week: 470
+    index: 3901
+    indexInWeek: 3
+    title: omoutabi
+    artist: ん・フェニ
+    year: 2026
+    nation: JPN
+    label: ビクターエンタテイメント
+    youtube: rPOob6DKDpw
+    selector: 草野マサムネ
+  - id: "2027047004"
+    week: 470
+    index: 3902
+    indexInWeek: 4
+    title: よだか
+    artist: Trooper Salute
+    year: 2026
+    nation: JPN
+    label: ブリキレコーズ
+    youtube: c2Ns7W1uAy0
+    selector: 草野マサムネ
+  - id: "2027047005"
+    week: 470
+    index: 3903
+    indexInWeek: 5
+    title: Feel Dead
+    artist: syrup16g
+    year: 2026
+    nation: JPN
+    label: DAIZAWA RECORDS
+    youtube: 4V2EVk3L1zc
+    selector: 草野マサムネ
+  - id: "2027047006"
+    week: 470
+    index: 3904
+    indexInWeek: 6
+    title: Good Vibes Only
+    artist: EMNW
+    year: 2026
+    nation: JPN
+    label: EMNW
+    youtube: _pVCUOHWsKQ
+    selector: 草野マサムネ
+  - id: "2027047007"
+    week: 470
+    index: 3905
+    indexInWeek: 7
+    title: たまや
+    artist: OKAME
+    year: 2026
+    nation: JPN
+    label: KODO RECORDS
+    youtube: tEEZb8UeLLk
+    selector: 草野マサムネ
+  - id: "2027047008"
+    week: 470
+    index: 3906
+    indexInWeek: 8
+    title: GO
+    artist: Bray me
+    year: 2026
+    nation: JPN
+    label: NottDagr
+    youtube: L5PIT-jKc9w
+    selector: 草野マサムネ
